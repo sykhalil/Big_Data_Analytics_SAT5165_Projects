@@ -12,11 +12,21 @@ From our Colab notebook: "We propose to classify microscopic red blood cell imag
 We will use the Malaria dataset containing 27,558 labeled RGB cell images: 13,779 parasitized and 13,779 uninfected. Images have varying dimensions and will be standardized before training. We download the dataset from the following link: https://www.tensorflow.org/datasets/catalog/malaria
 
 ## File Structure
-* fitted_models: Folder of fitted CNN models from hyperparameter tuning so they can be reused, since the model fitting process took between 22-27 consecutive hours to run each time.
-* noelle_results_screenshots: Folder of screenshotted results from the model-tuning section of the project.
-* sandra_results_screenshots: Folder of screenshotted results from the preprocessing/EDA section of the project.
-* suha_results_screenshots: Folder of screenshotted results from the data splitting, data augmentation, and baseline model fitting section of the project.
-* Group 1- Malaria Cells Classification - Suha-Sandra-Noelle.pptx: Our group's presentation.
-* malaria_data_partitions.npz: Saved data partitions from fitting the baseline model.
-* ml_only_notebook.ipynb: Notebook used by Noelle, used only to fit the 144 CNN models with tuned hyperparameter combinations. **No results other than the model fitting should be considered from this notebook. All results are located in the whole-team notebook.**
-* suha_sandra_noelle_large_project_2: The notebook containing the team's full workflow: EDA, preprocessing, data splitting, baseline model fitting, baseline evaluation, hyperparameter tuning (with %%script echo skipping on the model-fitting cell due to unreasonable runtime), model evaluation, and final test-set evaluation on the best model.
+
+- **`fitted_models/`**: Saved CNN models from hyperparameter tuning, allowing reuse without repeating the computationally expensive training process (approximately 22–27 hours).
+- **`noelle_results_screenshots/`**: Screenshots of hyperparameter tuning and model evaluation results.
+- **`sandra_results_screenshots/`**: Screenshots of exploratory data analysis (EDA) and preprocessing results.
+- **`suha_results_screenshots/`**: Screenshots of data splitting, augmentation, baseline CNN training, and evaluation results.
+
+### Presentation and Reports
+- **`Group 1- Malaria Cells Classification - Suha- Sandra- Noelle.pptx`**: Final group presentation covering the project methodology, experiments, and results.
+- **`Group 1- Malaria Cells Classification - Suha- Sandra- Noelle.pdf`**: PDF version of the group presentation.
+- **`Report_Summary_Sandra.pdf`**: Sandra's individual project report.
+- **`Suha_Khalil_Large_project_2_Report.pdf`**: Suha's individual project report.
+- **`final_report_noelle.pdf`**: Noelle's individual project report.
+
+### Notebooks and Data
+- **`suha_sandra_noelle_large_project_2.ipynb`**: Main notebook containing the complete team workflow: EDA, preprocessing, data splitting, augmentation, baseline CNN training and evaluation, hyperparameter tuning, model comparison, and final test-set evaluation. The computationally expensive model-fitting cell is intentionally skipped using `%%script echo skipping`.
+- **`ml_only_notebook.ipynb`**: Notebook used to fit the 144 CNN hyperparameter configurations. Results outside the model-fitting process should not be considered authoritative; final evaluation results are documented in the main team notebook.
+- **`extra_experiment.ipynb`**: Notebook containing additional project experiments.
+- **`malaria_data_partitions.npz`**: Saved training, validation, and testing partitions used for CNN development and evaluation.
